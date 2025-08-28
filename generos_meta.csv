@@ -1,0 +1,185 @@
+Genre,Meta_score,IMDB_Rating
+"Action, Adventure",71.8,8.18
+"Action, Adventure, Comedy",66.85714285714286,7.828571428571428
+"Action, Adventure, Drama",80.46153846153847,8.176923076923076
+"Action, Adventure, Family",78.0,7.6
+"Action, Adventure, Fantasy",78.33333333333333,8.200000000000001
+"Action, Adventure, History",85.0,7.9
+"Action, Adventure, Horror",71.0,7.9
+"Action, Adventure, Mystery",57.0,7.6
+"Action, Adventure, Romance",97.0,7.9
+"Action, Adventure, Sci-Fi",71.52380952380952,7.928571428571429
+"Action, Adventure, Thriller",78.4,7.74
+"Action, Adventure, War",68.0,7.7
+"Action, Adventure, Western",85.5,7.800000000000001
+"Action, Biography, Crime",81.0,7.699999999999999
+"Action, Biography, Drama",67.66666666666667,7.866666666666666
+"Action, Comedy, Crime",68.0,7.949999999999999
+"Action, Comedy, Fantasy",73.66666666666667,7.766666666666667
+"Action, Comedy, Mystery",81.0,7.8
+"Action, Crime, Drama",72.54545454545455,7.840909090909091
+"Action, Crime, Mystery",80.0,7.6
+"Action, Crime, Thriller",69.125,7.775
+"Action, Drama",53.5,7.65
+"Action, Drama, History",77.0,7.766666666666667
+"Action, Drama, Mystery",72.0,8.08
+"Action, Drama, Sci-Fi",69.5,8.149999999999999
+"Action, Drama, Sport",71.0,8.2
+"Action, Drama, Thriller",58.0,7.8
+"Action, Drama, War",80.0,8.149999999999999
+"Action, Drama, Western",79.0,8.0
+"Action, Mystery, Thriller",75.33333333333333,7.866666666666667
+"Action, Sci-Fi",77.33333333333333,8.4
+"Action, Sci-Fi, Thriller",82.5,8.0
+"Action, Thriller",65.33333333333333,7.866666666666666
+"Adventure, Biography, Crime",82.0,7.8
+"Adventure, Biography, Drama",85.2,7.9799999999999995
+"Adventure, Comedy, Crime",78.5,7.9
+"Adventure, Comedy, Drama",73.8,7.74
+"Adventure, Comedy, Family",74.66666666666667,7.733333333333333
+"Adventure, Comedy, Fantasy",82.0,7.8999999999999995
+"Adventure, Comedy, Sci-Fi",72.0,8.15
+"Adventure, Comedy, War",50.0,7.6
+"Adventure, Drama",75.0,8.1
+"Adventure, Drama, Fantasy",70.66666666666667,7.8999999999999995
+"Adventure, Drama, History",85.5,8.0
+"Adventure, Drama, Musical",84.0,8.1
+"Adventure, Drama, Romance",82.0,7.75
+"Adventure, Drama, Sci-Fi",79.33333333333333,8.166666666666666
+"Adventure, Drama, Thriller",78.75,8.025
+"Adventure, Drama, War",78.0,8.2
+"Adventure, Drama, Western",89.25,7.975
+"Adventure, Family, Fantasy",75.28571428571429,7.785714285714286
+"Adventure, Fantasy",62.0,7.8
+"Adventure, History, War",91.0,7.8
+"Adventure, Horror, Sci-Fi",90.0,7.9
+"Adventure, Mystery, Thriller",98.0,8.3
+"Adventure, Sci-Fi",81.5,8.15
+"Adventure, Thriller",87.0,8.0
+"Animation, Action, Adventure",81.0,7.959999999999999
+"Animation, Action, Crime",68.5,7.95
+"Animation, Action, Fantasy",62.0,7.7
+"Animation, Adventure, Comedy",83.30434782608695,7.934782608695652
+"Animation, Adventure, Drama",79.57142857142857,7.957142857142857
+"Animation, Adventure, Family",80.0,7.966666666666667
+"Animation, Adventure, Fantasy",86.0,8.1
+"Animation, Biography, Crime",62.0,7.8
+"Animation, Biography, Drama",86.5,7.9
+"Animation, Comedy, Crime",72.0,7.6
+"Animation, Comedy, Drama",91.0,7.8
+"Animation, Comedy, Fantasy",73.0,7.7
+"Animation, Drama, Family",76.25,7.85
+"Animation, Drama, Fantasy",78.5,8.0
+"Animation, Drama, Romance",90.0,7.6
+"Animation, Drama, War",94.0,8.5
+"Animation, Family, Fantasy",89.4,7.9
+"Animation, Sci-Fi",73.0,7.8
+"Biography, Comedy, Drama",73.42857142857143,7.914285714285714
+"Biography, Crime, Drama",75.125,7.925
+"Biography, Drama",80.0909090909091,7.972727272727273
+"Biography, Drama, Family",67.0,7.8
+"Biography, Drama, History",78.22727272727273,7.968181818181819
+"Biography, Drama, Music",72.85714285714286,7.857142857142857
+"Biography, Drama, Romance",72.0,7.7
+"Biography, Drama, Sport",71.14285714285714,7.771428571428571
+"Biography, Drama, Thriller",81.0,7.833333333333333
+"Biography, Drama, War",91.0,7.9
+Comedy,77.83333333333333,7.833333333333333
+"Comedy, Crime",71.2,7.76
+"Comedy, Crime, Drama",75.76923076923077,7.884615384615385
+"Comedy, Crime, Mystery",86.0,8.0
+"Comedy, Crime, Romance",73.0,8.1
+"Comedy, Crime, Sport",71.0,8.1
+"Comedy, Drama",80.06896551724138,7.841379310344828
+"Comedy, Drama, Family",75.75,7.975
+"Comedy, Drama, Fantasy",72.5,7.75
+"Comedy, Drama, Music",86.0,7.866666666666667
+"Comedy, Drama, Musical",54.0,8.0
+"Comedy, Drama, Romance",76.73913043478261,7.8478260869565215
+"Comedy, Drama, Thriller",80.66666666666667,8.133333333333333
+"Comedy, Drama, War",75.33333333333333,7.933333333333334
+"Comedy, Family",70.0,7.75
+"Comedy, Family, Fantasy",88.0,7.8
+"Comedy, Family, Romance",91.0,7.8
+"Comedy, Fantasy, Romance",76.0,7.8
+"Comedy, Horror",76.0,7.800000000000001
+"Comedy, Music",92.0,7.9
+"Comedy, Music, Musical",96.0,7.6
+"Comedy, Music, Romance",98.0,8.2
+"Comedy, Musical, Romance",99.0,8.3
+"Comedy, Musical, War",93.0,7.8
+"Comedy, Mystery, Romance",83.0,7.9
+"Comedy, Romance",85.33333333333333,8.066666666666666
+"Comedy, War",87.5,7.949999999999999
+"Comedy, Western",73.0,7.7
+"Crime, Drama",81.54545454545455,8.168181818181818
+"Crime, Drama, Fantasy",71.5,8.25
+"Crime, Drama, Film-Noir",96.0,8.075
+"Crime, Drama, History",65.0,7.8
+"Crime, Drama, Musical",61.0,8.0
+"Crime, Drama, Mystery",74.14285714285714,7.89047619047619
+"Crime, Drama, Romance",72.0,7.825
+"Crime, Drama, Sci-Fi",77.0,8.3
+"Crime, Drama, Thriller",74.24,7.92
+"Crime, Film-Noir, Thriller",88.0,7.9
+"Crime, Mystery, Thriller",85.0,8.05
+"Crime, Thriller",74.33333333333333,7.966666666666666
+Drama,78.01408450704226,7.938028169014085
+"Drama, Family",66.0,8.0
+"Drama, Family, Fantasy",86.0,8.15
+"Drama, Family, Musical",76.33333333333333,7.866666666666667
+"Drama, Family, Sport",72.5,8.25
+"Drama, Fantasy, History",88.0,8.2
+"Drama, Fantasy, Music",66.5,7.949999999999999
+"Drama, Fantasy, Mystery",68.0,7.6
+"Drama, Fantasy, Romance",71.5,7.875
+"Drama, Fantasy, War",98.0,8.2
+"Drama, Film-Noir",86.0,8.05
+"Drama, Film-Noir, Romance",100.0,7.9
+"Drama, History",96.0,8.0
+"Drama, History, Music",70.0,7.7
+"Drama, History, Mystery",82.0,7.8
+"Drama, History, Romance",97.0,8.1
+"Drama, History, Thriller",81.75,7.85
+"Drama, History, War",69.66666666666667,7.766666666666667
+"Drama, Horror",83.0,8.0
+"Drama, Horror, Mystery",90.0,7.7
+"Drama, Horror, Sci-Fi",87.75,7.725
+"Drama, Horror, Thriller",78.66666666666667,7.8
+"Drama, Music",73.4,8.0
+"Drama, Music, Musical",76.0,7.85
+"Drama, Music, Mystery",85.0,7.9
+"Drama, Music, Romance",73.8,7.840000000000001
+"Drama, Mystery",90.66666666666667,8.033333333333333
+"Drama, Mystery, Romance",85.5,7.949999999999999
+"Drama, Mystery, Sci-Fi",77.75,8.125
+"Drama, Mystery, Thriller",80.33333333333333,7.922222222222222
+"Drama, Mystery, War",87.0,8.350000000000001
+"Drama, Romance",82.6875,7.93125
+"Drama, Romance, Sci-Fi",89.5,8.15
+"Drama, Romance, Thriller",78.0,7.85
+"Drama, Romance, War",86.75,8.025
+"Drama, Sci-Fi",88.25,7.925000000000001
+"Drama, Sci-Fi, Thriller",67.0,7.7
+"Drama, Sport",74.66666666666667,7.8999999999999995
+"Drama, Thriller",75.72727272727273,7.863636363636363
+"Drama, Thriller, War",74.5,8.0
+"Drama, Thriller, Western",89.0,7.9
+"Drama, War",82.92307692307692,8.069230769230769
+"Drama, War, Western",77.0,7.6
+"Drama, Western",84.8,7.9799999999999995
+"Family, Fantasy, Musical",67.0,7.8
+"Family, Sci-Fi",91.0,7.8
+"Film-Noir, Mystery",96.0,8.0
+"Film-Noir, Mystery, Thriller",97.0,8.1
+"Film-Noir, Thriller",94.0,7.8
+Horror,84.5,7.9
+"Horror, Mystery, Sci-Fi",57.0,8.1
+"Horror, Mystery, Thriller",75.5,7.85
+"Horror, Sci-Fi",88.0,8.05
+"Horror, Thriller",88.0,7.800000000000001
+"Mystery, Romance, Thriller",100.0,8.3
+"Mystery, Sci-Fi, Thriller",70.0,7.8
+"Mystery, Thriller",78.6,8.08
+Thriller,81.0,7.8
+Western,78.25,8.35
